@@ -1,0 +1,64 @@
+{
+  "renders": [
+    {
+      "file": "renders/01-yadernyy-poezd-sssr/01-yadernyy-poezd-sssr_v1.mp4",
+      "duration_sec": 52.7,
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "size_mb": 2.6,
+      "subtitles": "renders/01-yadernyy-poezd-sssr/01-yadernyy-poezd-sssr.srt"
+    },
+    {
+      "file": "renders/02-naklonnaya-bronya/02-naklonnaya-bronya_v1.mp4",
+      "duration_sec": 45.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "size_mb": 3.6,
+      "subtitles": "renders/02-naklonnaya-bronya/02-naklonnaya-bronya.srt"
+    },
+    {
+      "file": "renders/03-ozero-nios/03-ozero-nios_v1.mp4",
+      "duration_sec": 52.87,
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "size_mb": 3.7,
+      "subtitles": "renders/03-ozero-nios/03-ozero-nios.srt"
+    },
+    {
+      "file": "renders/04-kashalot/04-kashalot_v1.mp4",
+      "duration_sec": 51.97,
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "size_mb": 2.9,
+      "subtitles": "renders/04-kashalot/04-kashalot.srt"
+    },
+    {
+      "file": "renders/05-chikagskiy-reaktor/05-chikagskiy-reaktor_v1.mp4",
+      "duration_sec": 52.0,
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "video": "h264",
+      "audio": "aac",
+      "channels": 2,
+      "size_mb": 2.7,
+      "subtitles": "renders/05-chikagskiy-reaktor/05-chikagskiy-reaktor.srt"
+    }
+  ]
+}

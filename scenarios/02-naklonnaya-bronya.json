@@ -4,15 +4,19 @@
   "title": "Наклонная броня танка: почему снаряд рикошетит",
   "category": "Физика / Военное дело",
   "goal": "Визуальный парадокс «тонкая броня крепче толстой»",
-  "duration_sec": 45,
+  "duration_sec": 45.0,
   "aspect_ratio": "9:16",
-  "palette": ["#e8dfcd", "#141414", "#c8281e"],
+  "palette": [
+    "#e8dfcd",
+    "#141414",
+    "#c8281e"
+  ],
   "hook": "Как тонкая броня в 2 раза прочнее толстой? Секрет в геометрии.",
   "cta_question": "А как думаете, помогает ли это от ракет сверху?",
   "shots": [
     {
-      "start": 0,
-      "end": 3,
+      "start": 0.0,
+      "end": 7.82,
       "visual": "Крупный план: два стальных листа — один толстый (100 мм), второй тонкий (50 мм) под углом. Снаряд пробивает толстый и отскакивает от тонкого.",
       "voiceover": "Как тонкая броня в 2 раза прочнее толстой? Секрет в геометрии.",
       "on_screen": "50 мм > 100 мм?",
@@ -20,8 +24,8 @@
       "image_prompt": "two steel plates on beige paper background, thick vertical 100 mm plate pierced by a shell, thin 50 mm plate tilted at 60 degrees deflecting the same shell, red trajectory lines, black ink linework, technical illustration"
     },
     {
-      "start": 3,
-      "end": 15,
+      "start": 7.82,
+      "end": 19.89,
       "visual": "Схема сверху: снаряд летит горизонтально в вертикальный лист 100 мм — путь внутри металла 100 мм. Потом в наклонный лист 60 мм — пунктирная линия пути внутри металла длиннее.",
       "voiceover": "Когда снаряд бьёт в наклонный лист, ему приходится пройти внутри металла в 2–3 раза больший путь. Как будто броня стала толще.",
       "on_screen": "Путь внутри металла ×2",
@@ -29,8 +33,8 @@
       "image_prompt": "top-down diagram comparing a shell path inside a vertical 100 mm plate and inside a tilted 60 mm plate, dashed red line showing the longer diagonal path, dimension lines and labels, beige background, black linework"
     },
     {
-      "start": 15,
-      "end": 30,
+      "start": 19.89,
+      "end": 31.99,
       "visual": "3D-разрез башни танка: рикошет от наклонной плиты уходит вверх, не задевая экипаж. Рядом вариант с вертикальной плитой — осколки летят внутрь.",
       "voiceover": "Плюс угол заставляет снаряд скользить и рикошетить. Вертикальная броня пропускает осколки внутрь, наклонная отводит удар.",
       "on_screen": "Рикошет отводит энергию",
@@ -38,8 +42,8 @@
       "image_prompt": "cutaway 3D turret diagram, sloped front plate deflecting a shell upward, side-by-side vertical plate version with fragments spraying into crew compartment, beige background, black linework, red impact trajectories"
     },
     {
-      "start": 30,
-      "end": 45,
+      "start": 31.99,
+      "end": 45.0,
       "visual": "Схема «Щучий нос» (наклон со всех сторон) и современная композитная броня (сэндвич из слоёв).",
       "voiceover": "Поэтому современные танки делают с наклонными плитами и многослойными «сэндвичами». А как думаете, помогает ли это от ракет сверху?",
       "on_screen": "Слабый угол — крыша",

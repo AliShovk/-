@@ -4,15 +4,19 @@
   "title": "Зачем кашалоту 2 тонны воска в голове",
   "category": "Биология / Глубина",
   "goal": "Необычный анатомический факт плюс физика давления",
-  "duration_sec": 52,
+  "duration_sec": 52.0,
   "aspect_ratio": "9:16",
-  "palette": ["#071626", "#cfe6f2", "#e8862a"],
+  "palette": [
+    "#071626",
+    "#cfe6f2",
+    "#e8862a"
+  ],
   "hook": "Чтобы нырять на 2 километра, кашалот использует голову как гидравлический поршень.",
   "cta_question": "Кто сильнее — кашалот или кальмар размером с автобус?",
   "shots": [
     {
-      "start": 0,
-      "end": 3,
+      "start": 0.0,
+      "end": 9.09,
       "visual": "Схема кашалота в разрезе. Огромная голова заполнена жёлтой массой (спермацет). Внизу — бездна 2000 м.",
       "voiceover": "Чтобы нырять на 2 километра и охотиться на гигантских кальмаров, кашалот использует голову как гидравлический поршень.",
       "on_screen": "Голова-поршень",
@@ -20,8 +24,8 @@
       "image_prompt": "sperm whale silhouette cutaway in deep dark ocean, huge head filled with warm amber wax mass, depth scale to 2000 m below, light contour lines on whale, orange accent labels, cinematic 9:16"
     },
     {
-      "start": 3,
-      "end": 15,
+      "start": 9.09,
+      "end": 19.87,
       "visual": "Увеличение головы: верхняя полость со спермацетовым органом (воск), нижняя — воздушная подушка и череп.",
       "voiceover": "В его голове — до 2 тонн особого воска. При вдохе холодной воды воск застывает и становится плотнее воды.",
       "on_screen": "2 тонны воска",
@@ -29,8 +33,8 @@
       "image_prompt": "zoomed anatomical cutaway of a sperm whale head, upper spermaceti organ filled with wax, lower air sac and skull, callout labels, deep blue background, amber wax highlighted, technical illustration"
     },
     {
-      "start": 15,
-      "end": 30,
+      "start": 19.87,
+      "end": 32.78,
       "visual": "Стрелки вниз: кит опускает голову, жир нагревается от крови, расширяется и выталкивает воду — кит камнем идёт вниз.",
       "voiceover": "Когда кит хочет нырнуть, кровь нагревает воск. Он плавится, расширяется и меняет плавучесть — кит уходит вниз без единого взмаха хвостом.",
       "on_screen": "Меняет плавучесть",
@@ -38,8 +42,8 @@
       "image_prompt": "whale head tilted downward, heat from blood warming the wax, expansion arrows and water displacement arrows, buoyancy change diagram, deep blue water column, orange heat accents"
     },
     {
-      "start": 30,
-      "end": 45,
+      "start": 32.78,
+      "end": 43.22,
       "visual": "Схема звуковой линзы: отражение щелчков от добычи проходит через жировую подушку и фокусируется в мощный луч.",
       "voiceover": "А ещё эта же масса работает как акустическая линза: фокусирует эхолокацию такой мощности, что оглушает кальмара на расстоянии.",
       "on_screen": "Акустическая линза",
@@ -47,8 +51,8 @@
       "image_prompt": "echolocation diagram: clicks emitted, reflected from a squid, passing through a fat lens and converging into a focused beam, sound wave arcs, deep blue background, light blue contours, orange target marker"
     },
     {
-      "start": 45,
-      "end": 52,
+      "start": 43.22,
+      "end": 52.0,
       "visual": "Кашалот всплывает, на голове шрам от щупалец. Вопрос на экране.",
       "voiceover": "Но зачем ему тогда шрам от кальмара размером с автобус? Ответ — в следующем видео.",
       "on_screen": "Кто сильнее?",

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+renders/*/audio/
+.agent_tmp/
