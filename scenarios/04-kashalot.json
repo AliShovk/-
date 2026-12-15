@@ -1,0 +1,59 @@
+{
+  "id": "04",
+  "slug": "kashalot",
+  "title": "Зачем кашалоту 2 тонны воска в голове",
+  "category": "Биология / Глубина",
+  "goal": "Необычный анатомический факт плюс физика давления",
+  "duration_sec": 52,
+  "aspect_ratio": "9:16",
+  "palette": ["#071626", "#cfe6f2", "#e8862a"],
+  "hook": "Чтобы нырять на 2 километра, кашалот использует голову как гидравлический поршень.",
+  "cta_question": "Кто сильнее — кашалот или кальмар размером с автобус?",
+  "shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "visual": "Схема кашалота в разрезе. Огромная голова заполнена жёлтой массой (спермацет). Внизу — бездна 2000 м.",
+      "voiceover": "Чтобы нырять на 2 километра и охотиться на гигантских кальмаров, кашалот использует голову как гидравлический поршень.",
+      "on_screen": "Голова-поршень",
+      "sfx": "Глубокий подводный гул",
+      "image_prompt": "sperm whale silhouette cutaway in deep dark ocean, huge head filled with warm amber wax mass, depth scale to 2000 m below, light contour lines on whale, orange accent labels, cinematic 9:16"
+    },
+    {
+      "start": 3,
+      "end": 15,
+      "visual": "Увеличение головы: верхняя полость со спермацетовым органом (воск), нижняя — воздушная подушка и череп.",
+      "voiceover": "В его голове — до 2 тонн особого воска. При вдохе холодной воды воск застывает и становится плотнее воды.",
+      "on_screen": "2 тонны воска",
+      "sfx": "Клик на подписях",
+      "image_prompt": "zoomed anatomical cutaway of a sperm whale head, upper spermaceti organ filled with wax, lower air sac and skull, callout labels, deep blue background, amber wax highlighted, technical illustration"
+    },
+    {
+      "start": 15,
+      "end": 30,
+      "visual": "Стрелки вниз: кит опускает голову, жир нагревается от крови, расширяется и выталкивает воду — кит камнем идёт вниз.",
+      "voiceover": "Когда кит хочет нырнуть, кровь нагревает воск. Он плавится, расширяется и меняет плавучесть — кит уходит вниз без единого взмаха хвостом.",
+      "on_screen": "Меняет плавучесть",
+      "sfx": "Низкий «поршневой» звук",
+      "image_prompt": "whale head tilted downward, heat from blood warming the wax, expansion arrows and water displacement arrows, buoyancy change diagram, deep blue water column, orange heat accents"
+    },
+    {
+      "start": 30,
+      "end": 45,
+      "visual": "Схема звуковой линзы: отражение щелчков от добычи проходит через жировую подушку и фокусируется в мощный луч.",
+      "voiceover": "А ещё эта же масса работает как акустическая линза: фокусирует эхолокацию такой мощности, что оглушает кальмара на расстоянии.",
+      "on_screen": "Акустическая линза",
+      "sfx": "Щелчки эхолокации",
+      "image_prompt": "echolocation diagram: clicks emitted, reflected from a squid, passing through a fat lens and converging into a focused beam, sound wave arcs, deep blue background, light blue contours, orange target marker"
+    },
+    {
+      "start": 45,
+      "end": 52,
+      "visual": "Кашалот всплывает, на голове шрам от щупалец. Вопрос на экране.",
+      "voiceover": "Но зачем ему тогда шрам от кальмара размером с автобус? Ответ — в следующем видео.",
+      "on_screen": "Кто сильнее?",
+      "sfx": "Точка, тишина",
+      "image_prompt": "sperm whale rising toward the surface, circular tentacle scars on its head, dark blue water with light rays above, single orange question mark accent, poster composition"
+    }
+  ]
+}

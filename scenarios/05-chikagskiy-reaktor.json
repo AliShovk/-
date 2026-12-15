@@ -1,0 +1,59 @@
+{
+  "id": "05",
+  "slug": "chikagskiy-reaktor",
+  "title": "Почему Чикагский реактор построили под трибунами стадиона",
+  "category": "История / Наука",
+  "goal": "Исторический парадокс плюс физика цепной реакции",
+  "duration_sec": 52,
+  "aspect_ratio": "9:16",
+  "palette": ["#ece3d2", "#1d3557", "#d62828"],
+  "hook": "Первый в мире ядерный реактор запустили под трибунами стадиона и без системы охлаждения.",
+  "cta_question": "Почему они рискнули стадионом?",
+  "shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "visual": "Чертеж стадиона Stagg Field (Чикаго), под западными трибунами — зал с кучей графитовых кирпичей. Над ними — пустые трибуны.",
+      "voiceover": "Первый в мире ядерный реактор запустили не в секретной лаборатории, а под трибунами стадиона. И без системы охлаждения.",
+      "on_screen": "Реактор под трибунами, 1942",
+      "sfx": "Тихий гул, щелчок счётчика",
+      "image_prompt": "architectural blueprint of Stagg Field stadium, cutaway showing a squash court hall under the west stands filled with a pile of graphite bricks, empty grandstands above, sandy paper background, dark blue linework, red accent"
+    },
+    {
+      "start": 3,
+      "end": 15,
+      "visual": "Разрез кучи: слои чёрного графита, внутри — куски урана (синие кубики) и стержни из кадмия.",
+      "voiceover": "Проект «Чикагская поленница»: 6 тонн урана и 45 тысяч графитовых блоков. Графит замедлял нейтроны, чтобы началась цепная реакция.",
+      "on_screen": "6 т урана / 45 000 блоков",
+      "sfx": "Клик на цифрах",
+      "image_prompt": "cross-section of a graphite brick pile reactor: alternating black graphite layers, blue uranium cubes, cadmium control rods, dimension labels, blueprint style on sandy paper, dark blue ink, red accents"
+    },
+    {
+      "start": 15,
+      "end": 30,
+      "visual": "Красные точки-нейтроны летают и размножаются. Вдвигается кадмиевый стержень — реакция гаснет.",
+      "voiceover": "Управляли реакцией вручную: вдвигали кадмиевые стержни, которые пожирали нейтроны. Никакой защиты от радиации не было.",
+      "on_screen": "Ручное управление",
+      "sfx": "Щелчки счётчика Гейгера",
+      "image_prompt": "red neutron dots multiplying through graphite layers, a cadmium rod sliding in and absorbing neutrons until the field goes dark, schematic labels, sandy paper background, blueprint linework"
+    },
+    {
+      "start": 30,
+      "end": 45,
+      "visual": "Учёный (Энрико Ферми) стоит у пульта, последний стержень вытягивают. Загорается лампочка.",
+      "voiceover": "2 декабря 1942 года реактор вышел на критический режим на 28 минут. Один из учёных принёс бутылку кьянти — так отметили начало атомной эры.",
+      "on_screen": "28 минут реакции",
+      "sfx": "Тишина, затем тихий щелчок лампы",
+      "image_prompt": "1940s physicist at a control desk in a squash court, last control rod being pulled out by hand, single lamp lighting up, graphite pile in the background, sandy paper tones, dark blue shadows, red lamp accent"
+    },
+    {
+      "start": 45,
+      "end": 52,
+      "visual": "Схема: если бы стержни не сработали, взрыв уничтожил бы центр города. Но физики пошли на риск.",
+      "voiceover": "Почему они рискнули стадионом? Потому что война шла быстрее, чем строились бункеры.",
+      "on_screen": "Риск ради скорости",
+      "sfx": "Точка, тишина",
+      "image_prompt": "aerial blueprint of Chicago campus with a red blast radius circle over the stadium, empty grandstands above the reactor, sandy paper background, dark blue linework, single red accent"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "01",
+  "slug": "yadernyy-poezd-sssr",
+  "title": "Секретный ядерный поезд СССР",
+  "category": "Инженерия / История",
+  "goal": "Вызвать шок масштабом и вопросом «почему не построили»",
+  "duration_sec": 50,
+  "aspect_ratio": "9:16",
+  "palette": ["#1b1d1f", "#7a8085", "#e04a1a"],
+  "hook": "Представь поезд, который невозможно остановить даже ядерным ударом.",
+  "cta_question": "Как думаете, он всё ещё где-то стоит в туннелях?",
+  "shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "visual": "Тёмный туннель, по рельсам едет силуэт поезда с ядерной ракетой на платформе. Резкий зум на ракету.",
+      "voiceover": "Представь поезд, который невозможно остановить даже ядерным ударом.",
+      "on_screen": "ЯДЕРНЫЙ ПОЕЗД СССР",
+      "sfx": "Гул поезда, резкий бас",
+      "image_prompt": "dark concrete railway tunnel, silhouette of a military train carrying an intercontinental missile on a flatcar, headlights cutting haze, graphite grey and orange accent palette, dramatic zoom, cinematic 9:16"
+    },
+    {
+      "start": 3,
+      "end": 12,
+      "visual": "Схема в разрезе: вагон-локомотив, вагон управления, ракетные шахты, вагоны прикрытия. Стрелки показывают толщину брони.",
+      "voiceover": "В 1980-х СССР начал проект «Молодец». Это не просто поезд, а подземный ракетный крейсер. Внутри — три межконтинентальные ракеты.",
+      "on_screen": "Проект «Молодец» / 3 ракеты",
+      "sfx": "Тихий гул, клик на подписях",
+      "image_prompt": "technical cutaway diagram of a Soviet missile train: locomotive car, command car, three vertical missile silos, support cars, callout arrows with armour thickness labels, graphite background, grey metal, orange accents, blueprint style"
+    },
+    {
+      "start": 12,
+      "end": 25,
+      "visual": "Разрез рельсов и колес: красные линии показывают давление на грунт. Рядом для сравнения обычный танк (лёгкий) и этот поезд (давит как дом).",
+      "voiceover": "Вес каждого вагона — сотни тонн. Он ломал бы мосты и рельсы. Инженеры придумали выдвижные домкраты, которые разгружали колёса перед пуском.",
+      "on_screen": "Вес > 200 тонн",
+      "sfx": "Скрип металла",
+      "image_prompt": "cross-section of rail, sleepers and soil with red pressure lines spreading downward, scale comparison of a light tank and a heavy rail car, retractable hydraulic jacks lifting the car, graphite background, orange accents, technical illustration"
+    },
+    {
+      "start": 25,
+      "end": 40,
+      "visual": "Спутник США на орбите сканирует территорию, а поезд заезжает в неприметный ангар в скале и маскируется под обычный товарняк.",
+      "voiceover": "Американцы не могли отследить его со спутников: поезд уходил в туннели и менял маршрут. Один состав мог дать залп из любой точки страны.",
+      "on_screen": "Невидим для спутников",
+      "sfx": "Whoosh, далёкий сигнал сканера",
+      "image_prompt": "reconnaissance satellite above a snowy forest, scan cone over railway, missile train entering a hidden hangar inside a rock cliff, camouflage net turning it into an ordinary freight train, graphite and grey palette, orange scan lines"
+    },
+    {
+      "start": 40,
+      "end": 50,
+      "visual": "Поезд исчезает в темноте, вместо него появляется значок договора и вопросительный знак.",
+      "voiceover": "Но проект свернули: слишком дорого, а после договора о сокращении вооружений ракеты стали не нужны. Как думаете, он всё ещё где-то стоит в туннелях?",
+      "on_screen": "Почему проект закрыли?",
+      "sfx": "Точка, тишина",
+      "image_prompt": "train dissolving into black tunnel darkness, minimal treaty document icon and large question mark, graphite background, single orange accent, poster composition, empty space for caption"
+    }
+  ]
+}
