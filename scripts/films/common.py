@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import math
 import subprocess
 import sys
@@ -321,14 +322,15 @@ def build_audio(scenario: dict, slug: str, voice: str = "ru-RU-DmitryNeural") ->
     buf = np.zeros(int((total + 1.2) * SR), dtype=np.float32)
 
     for i, shot in enumerate(shots):
-        mp3 = out_dir / f"vo{i + 1}.mp3"
+        key = hashlib.md5(shot["voiceover"].encode("utf-8")).hexdigest()[:8]
+        mp3 = out_dir / f"vo{i + 1}_{key}.mp3"
         tts(shot["voiceover"], mp3, voice=voice)
         wav = _load_wav(mp3)
         slot = shot["end"] - shot["start"] - 0.12
         dur = wav.size / SR
         if dur > slot:
             tempo = min(1.4, dur / slot)
-            tmp = out_dir / f"vo{i + 1}_fit.wav"
+            tmp = out_dir / f"vo{i + 1}_{key}_fit.wav"
             subprocess.run(["ffmpeg", "-v", "quiet", "-y", "-i", str(mp3), "-filter:a",
                             f"atempo={tempo:.4f}", str(tmp)], check=True)
             wav = _load_wav(tmp)

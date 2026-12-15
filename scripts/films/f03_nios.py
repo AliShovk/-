@@ -58,7 +58,7 @@ def scene2(p: Painter, t: float, dur: float):
     ink, acc, bg = p.pal.mid_rgb, p.pal.accent_rgb, p.pal.bg_rgb
     water = mix(bg, WATER, 1.0)
 
-    p.tag(60, 300, "CO₂ копился на дне", 44, ink, 600, anchor="lm")
+    p.tag(60, 300, "CO2 копился на дне", 44, ink, 600, anchor="lm")
 
     top, bot = 470, 1290
     p.rect(110, top, 970, bot, fill=water, outline=mix(water, ink, 0.5), width=3)
@@ -82,7 +82,7 @@ def scene2(p: Painter, t: float, dur: float):
     # давление
     d = seg(t, 1.8, 1.2)
     if d > 0:
-        for i in range(4):
+        for i in range(3):
             x = 220 + i * 210
             p.arrow(x, top + 90, x, top + 300, acc, 4, 16, d)
         p.tag(540, 400, "давление воды", 34, acc, 600)
@@ -133,54 +133,57 @@ def scene4(p: Painter, t: float, dur: float):
     ink, acc, bg = p.pal.mid_rgb, p.pal.accent_rgb, p.pal.bg_rgb
     water = mix(bg, WATER, 1.0)
 
-    p.tag(60, 300, "CO₂ тяжелее воздуха", 44, ink, 600, anchor="lm")
+    p.tag(60, 300, "CO2 тяжелее воздуха", 44, ink, 600, anchor="lm")
 
-    # озеро слева
-    p.rect(60, 780, 300, 900, fill=water, outline=mix(water, ink, 0.4), width=2)
-    p.tag(180, 730, "озеро", 30, mix(bg, ink, 0.85), 400)
-
-    # рельеф: склон вниз направо
-    ground = [(300, 900), (460, 940), (620, 1010), (780, 1110), (940, 1230), (1020, 1290)]
-    p.poly(ground + [(1020, 1600), (300, 1600)], fill=mix(bg, ink, 0.08),
-           outline=mix(bg, ink, 0.45), width=3)
+    surface = [(300, 660), (450, 700), (600, 760), (750, 850), (900, 950), (1020, 1030)]
 
     def gy(x):
-        for i in range(len(ground) - 1):
-            x0, y0 = ground[i]
-            x1, y1 = ground[i + 1]
+        for i in range(len(surface) - 1):
+            x0, y0 = surface[i]
+            x1, y1 = surface[i + 1]
             if x0 <= x <= x1:
-                f = (x - x0) / (x1 - x0)
-                return y0 + (y1 - y0) * f
-        return ground[-1][1]
+                return y0 + (y1 - y0) * (x - x0) / (x1 - x0)
+        return surface[-1][1]
 
-    # деревья и дома
-    for x in (520, 600, 700, 800):
-        y = gy(x)
-        p.line(x, y, x, y - 66, mix(bg, ink, 0.45), 3)
-        p.poly([(x - 28, y - 66), (x, y - 126), (x + 28, y - 66)],
-               fill=mix(bg, ink, 0.12), outline=mix(bg, ink, 0.45), width=2)
-    for x in (420, 880):
-        y = gy(x)
-        p.rect(x, y - 60, x + 78, y, fill=mix(bg, ink, 0.1), outline=mix(bg, ink, 0.45), width=2)
-        p.poly([(x - 6, y - 60), (x + 39, y - 96), (x + 84, y - 60)],
-               fill=mix(bg, ink, 0.16), outline=mix(bg, ink, 0.45), width=2)
+    # склон
+    p.poly(surface + [(1020, 1520), (300, 1520)], fill=mix(bg, ink, 0.1))
+    for i in range(len(surface) - 1):
+        p.line(*surface[i], *surface[i + 1], mix(bg, ink, 0.5), 4)
 
-    # газовое одеяло вдоль земли
-    g = seg(t, 0.4, 2.0)
+    # озеро
+    p.poly([(60, 560), (300, 660), (300, 760), (60, 760)], fill=water,
+           outline=mix(water, ink, 0.45), width=3)
+    p.tag(180, 520, "озеро", 32, mix(bg, ink, 0.85), 400)
+
+    # газовое одеяло
+    g = seg(t, 0.3, 1.8)
     if g > 0:
         top_pts, bot_pts = [], []
         for i in range(13):
             x = 300 + i * 60
             y = gy(x)
-            top_pts.append((x, y - (70 + 18 * math.sin(i * 0.8 + t * 1.5)) * g))
-            bot_pts.append((x, y + 4))
-        p.poly(top_pts + bot_pts[::-1], fill=mix(water, ink, 0.2 * g))
-        p.line(*top_pts[0], *top_pts[-1], mix(acc, ink, 0.1), 3)
+            top_pts.append((x, y - (86 + 16 * math.sin(i * 0.9 + t * 1.6)) * g))
+            bot_pts.append((x, y + 3))
+        p.poly(top_pts + bot_pts[::-1], fill=mix(water, ink, 0.22 * g))
+        p.line(*top_pts[0], *top_pts[-1], mix(acc, ink, 0.25), 3)
 
-    if seg(t, 2.0, 1.0) > 0:
-        p.arrow(340, 1430, 980, 1430, acc, 5, 22, seg(t, 2.0, 1.0))
-        p.tag(660, 1360, "25 км от берега", 34, acc, 600)
-        p.tag(700, 1080, "невидимое одеяло газа", 32, acc, 600)
+    # деревья и дома поверх газа
+    for x in (470, 545, 620, 700, 780, 860):
+        y = gy(x)
+        p.line(x, y, x, y - 74, mix(bg, ink, 0.5), 4)
+        p.poly([(x - 30, y - 74), (x, y - 138), (x + 30, y - 74)],
+               fill=mix(bg, ink, 0.16), outline=mix(bg, ink, 0.55), width=3)
+    for x in (390, 930):
+        y = gy(x)
+        p.rect(x, y - 66, x + 86, y, fill=mix(bg, ink, 0.14), outline=mix(bg, ink, 0.55), width=3)
+        p.poly([(x - 8, y - 66), (x + 43, y - 106), (x + 94, y - 66)],
+               fill=mix(bg, ink, 0.2), outline=mix(bg, ink, 0.55), width=3)
+
+    p.tag(760, 900, "невидимое одеяло газа", 32, acc, 600)
+
+    if seg(t, 1.8, 1.0) > 0:
+        p.arrow(340, 1360, 980, 1360, acc, 5, 22, seg(t, 1.8, 1.0))
+        p.tag(660, 1290, "25 км от берега", 34, acc, 600)
 
 
 def scene5(p: Painter, t: float, dur: float):
