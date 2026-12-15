@@ -114,6 +114,8 @@ python3 scripts/build_srt.py scenarios/03-ozero-nios.json
 | 04 | [Кашалот](renders/04-kashalot/04-kashalot_v1.mp4) | готово | готово | готово | готово | 52,0 с |
 | 05 | [Чикагский реактор](renders/05-chikagskiy-reaktor/05-chikagskiy-reaktor_v1.mp4) | готово | готово | готово | готово | 52,0 с |
 
+Готовые файлы также лежат в [релизе v1.0](https://github.com/AliShovk/-/releases/tag/v1.0) — там их можно скачать одним списком.
+
 Все пять роликов собраны: 1080×1920, 30 fps, H.264 + AAC, озвучка `ru-RU-DmitryNeural`, субтитры рядом с видео. Спецификации — в `renders/manifest.json`.
 
 Отметки обновляются по мере производства. Готовый файл ролика — единственный источник правды о том, что выпущено.
