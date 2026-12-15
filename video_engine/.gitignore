@@ -1,0 +1,10 @@
+frames/
+voice/
+audio/
+preview/
+out.mp4
+out_raw.mp4
+preview_loop.gif
+contact_sheet.jpg
+__pycache__/
+out.srt

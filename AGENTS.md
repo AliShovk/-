@@ -1,6 +1,45 @@
 # AGENTS.md
 
-Репозиторий — производственный пакет для коротких вертикальных роликов (9:16, 45–55 с) в графическом стиле «схемы и разрезы».
+Репозиторий — производственный пакет для коротких вертикальных роликов (9:16, 44 с).
+Текущая версия роликов (v2) собрана движком `video_engine/` в мультяшно-схематичном стиле
+(плоская графика, персонаж, зерно, музыка). Старый пайплайн `scripts/` (тёмные схемы) оставлен как история.
+
+## video_engine — текущий движок
+
+- `video_engine/engine/flat2d.py` — палитра из `settings.json`, примитивы (`poly`, `rrect`, `circle`,
+  `capsule`, `plate`), 2D-риг `hero()`, `caption()`, `sticker()`, `grain()`.
+- `video_engine/engine/props.py` — `tag`, `arrow`, `dim_line`, `leader`, `hills`, `water`, `house`, `tree`, `stars`.
+- `video_engine/engine/kit.py` — фоны (`bg_paper`, `bg_night`, `bg_horizon`), `frame_panel`, `hook_title`, `finale_question`.
+- `video_engine/engine/episode.py` — `Cam`, таймлайн из `voice/lines.json`, титры/стикеры/эндкард, рендер в N процессов.
+- `video_engine/engine/score.py` — музыка 96 BPM + SFX + микс по RMS (`audio/mix.wav`).
+- `video_engine/episodes/NN-slug/` — `lines.txt`, `ep_*.py`, `settings.json` (палитра эпизода), `voice/`, `frames/`, `out.mp4`.
+- `video_engine/tools/` — `make_voice.py`, `build.py` (кодирование + loudnorm −14 LUFS), `make_srt.py`.
+
+Порядок сборки эпизода (тайминги зависят от озвучки, порядок жёсткий):
+
+```bash
+cd video_engine/episodes/01-poezd
+export VIDEO_MULT_SETTINGS=$PWD/settings.json
+python3 ../../tools/make_voice.py lines.txt
+python3 ../../engine/score.py
+python3 ep_poezd.py --preview          # сетка кадров, быстрая проверка
+python3 ep_poezd.py --render --workers 3
+python3 ../../tools/build.py
+python3 ../../tools/make_srt.py out.srt
+```
+
+Ловушки, на которые уже наступали:
+
+- `settings.py` мержит `DEFAULTS <- settings.json <- VIDEO_MULT_SETTINGS`; без переменной окружения
+  эпизодная палитра и `min_duration` не применятся, и длительность разъедется со звуком.
+- Пути в `paths` относительные — запускать из каталога эпизода.
+- `flat2d.poly()` принимает `(d, pts, fill, outline, w)`; `width=` из Pillow там нет.
+- `flat2d.circle()` принимает точку кортежем: `circle(d, (x, y), r, ...)`.
+- Камера показывает 1080×1920 из канвы 1500×2500: при `z=1` это x 210…1290, y 290…2210.
+  Всё важное держать внутри, иначе обрежется.
+- Кадр с grain и crf 18 весит ~30 МБ на 44 с — это нормально для YouTube, но не для git-истории.
+
+## Старый пайплайн (v1, история)
 
 ## Что где лежит
 
